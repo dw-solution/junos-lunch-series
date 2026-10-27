@@ -32,4 +32,4 @@ In Each Week's Folder
 - diagram/: the lab diagram as PNG, PDF, and draw.io, with its register spreadsheet, which records every interface, address, and hardware address in the lab. When the diagram and your memory disagree, the register wins.
 - configs/dayN/start and configs/dayN/solution: each node's configuration at the start and end of every day, as set commands. To jump to any day, paste that day's start file into each node with load set terminal, as the runbook shows.
 
-Prepared by Doug Webb.
+Prepared by Doug Webb. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); see LICENSE. You may share and adapt this material with credit.
