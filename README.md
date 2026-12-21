@@ -1,29 +1,79 @@
 Junos Lunch Series
 
-Hands-on labs from a working lunch series for network engineers, one hour a day. Each week is a self-contained Graphical Network Simulator-3 (GNS3) lab with a runbook that walks every step and shows the output you should expect, so you can rebuild the whole thing on your own.
+Hands-on labs from a working lunch series for network engineers, one hour a day. Each week is a self-contained Graphical Network Simulator-3 (GNS3) lab with a runbook that walks every step and shows the output you should expect, so you can rebuild the whole thing on your own. The weeks build on each other and are meant to be taken in order; they carry no fixed dates, so work through them at whatever pace suits you.
 
 Weeks
 
 | Week | Topic | Folder | Project file |
 |---|---|---|---|
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
+| 2 | Juniper Session Smart Router (SSR) | Not yet released | |
+| 3 | IS-IS | Not yet released | |
+| 4 | MPLS, part 1 of 2 | Not yet released | |
+| 5 | MPLS, part 2 of 2 | Not yet released | |
+| 6 | MP-BGP, part 1 of 2 | Not yet released | |
+| 7 | MP-BGP, part 2 of 2 | Not yet released | |
 
-Further weeks are added as they are taught.
+Each week's folder and release are added once its lab has been built and every check in it has passed. Two further sessions in the series are taught on site with real equipment and have no lab here.
 
 What You Need
 
-- GNS3 2.2 (built and tested on 2.2.59) with a server that can run QEMU virtual machines. Each Junos node wants about 5 GB of memory; week 1 runs five of them.
-- The Juniper images vJunos-router-25.4R1.12.qcow2 and vJunos-switch-25.4R1.12.qcow2, downloaded from Juniper. They are not included here.
-- GNS3 templates named exactly vJunos-router 25.4R1.12 and vJunos-switch-25.4R1.12, so the project finds them on import.
+GNS3 2.2 (built and tested on 2.2.59) on a Linux server, or the GNS3 VM, that can run QEMU virtual machines under Kernel-based Virtual Machine (KVM) acceleration. The Juniper nodes start with -cpu host, so a GNS3 VM needs nested virtualization turned on in its hypervisor.
+
+Images. Download these from Juniper with a Juniper account; they are licensed by Juniper and are not included here. Place each one on the GNS3 server under exactly the filename shown, because an imported project finds its disks by filename and will not start a node whose image is missing or renamed.
+
+| Image file | Weeks | Notes |
+|---|---|---|
+| vJunos-router-25.4R1.12.qcow2 | 1, 3 to 7 | Every router in the Junos weeks |
+| vJunos-switch-25.4R1.12.qcow2 | 1 | The switch on the week 1 switching day |
+| empty100G.qcow2 | 2 | Blank 100 GB base disk the installed SSR nodes are built on; create it with qemu-img create -f qcow2 empty100G.qcow2 100G |
+| SSR-7.2.3-8.r2.el9.x86_64.ibu-v1.iso | 2, optional | The SSR 7.2.3 installer. The week 2 project ships with SSR already installed, so you need the ISO only to build an SSR node from scratch |
+
+The hosts in every lab are GNS3's built-in Virtual PC Simulator (VPCS), and week 2 also uses the built-in Ethernet switch; neither needs an image.
+
+Templates. Create these before importing, named exactly as shown, so the nodes match your server's templates:
+
+| Template name | Image | Memory | vCPUs | Adapters | Adapter type | QEMU options |
+|---|---|---|---|---|---|---|
+| vJunos-router 25.4R1.12 | vJunos-router-25.4R1.12.qcow2 | 5120 MB | 4 | 17 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VMX,family=lab -cpu host |
+| vJunos-switch-25.4R1.12 | vJunos-switch-25.4R1.12.qcow2 | 5120 MB | 4 | 11 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VEX -cpu host |
+| Juniper-SSR-7.2.3 | empty100G.qcow2 (CD: the SSR ISO) | 16384 MB | 6 | 6 | virtio-net-pci | |
+
+On both vJunos templates set the disk interface to virtio and the action on close to power off.
+
+Server size. Every node in a week runs at once. Plan for at least this much free memory on the GNS3 server, plus headroom for the host itself:
+
+| Week | Nodes | Memory for the Juniper nodes |
+|---|---|---|
+| 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB |
+| 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB |
+| 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB |
+| 7 | 11 vJunos-router, 5 VPCS | 55 GB |
 
 Getting a Lab Running
 
 1. Download the week's .gns3project file from its release.
 2. In GNS3, choose File, Import portable project, and select it.
-3. Start all nodes, then wait about five minutes before logging in; the login prompt appears before the forwarding plane is ready.
+3. Start all nodes, then wait about five minutes before logging in; the login prompt appears before the forwarding plane is ready. SSR nodes take longer to bring their services up.
 4. Open the runbook in the week's folder and follow it from day 1.
 
-Every Junos node logs in as lab with password Juniper123. That login exists only in these labs. Every address comes from the documentation ranges (192.0.2.0/24, 198.51.100.0/24), and no node connects to anything outside the lab, so nothing here can collide with a real network.
+Logins
+
+These logins exist only in these labs, which never connect to anything outside themselves.
+
+| Node | Where | Username | Password |
+|---|---|---|---|
+| vJunos-router and vJunos-switch | Console | lab | Juniper123 |
+| vJunos-router and vJunos-switch | Console, root | root | Juniper123 |
+| SSR conductor and routers | Linux shell | t128 | 128tRoutes |
+| SSR conductor and routers | Programmable Command Line Interface (PCLI) | admin | 128Tadmin |
+| VPCS hosts | Console | none | none |
+
+The SSR logins are the factory defaults and are left that way on purpose, so nothing in week 2 depends on a password you were not given.
+
+Addressing
+
+Every address comes from the documentation ranges (192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24) or the benchmarking range (198.18.0.0/15), and no node has a management interface on anything outside the lab, so nothing here can collide with a real network.
 
 In Each Week's Folder
 
