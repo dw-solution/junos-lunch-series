@@ -18,7 +18,7 @@ Each week's folder and release are added once its lab has been built and every c
 
 What You Need
 
-GNS3 2.2 (built and tested on 2.2.59) on a Linux server, or the GNS3 VM, that can run QEMU virtual machines under Kernel-based Virtual Machine (KVM) acceleration. The Juniper nodes start with -cpu host, so a GNS3 VM needs nested virtualization turned on in its hypervisor.
+GNS3 3.0 (built and tested on 3.0.6) on a Linux server, or the GNS3 VM, that can run QEMU virtual machines under Kernel-based Virtual Machine (KVM) acceleration. The projects are exported from GNS3 3.0 and will not import into GNS3 2.2; on 2.2, build the lab by hand from the diagram and load each day's configuration files instead. The Juniper nodes start with -cpu host, so a GNS3 VM needs nested virtualization turned on in its hypervisor.
 
 Images. Download these from Juniper with a Juniper account; they are licensed by Juniper and are not included here. Place each one on the GNS3 server under exactly the filename shown, because an imported project finds its disks by filename and will not start a node whose image is missing or renamed.
 
@@ -37,9 +37,9 @@ Templates. Create these before importing, named exactly as shown, so the nodes m
 |---|---|---|---|---|---|---|
 | vJunos-router 25.4R1.12 | vJunos-router-25.4R1.12.qcow2 | 5120 MB | 4 | 17 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VMX,family=lab -cpu host |
 | vJunos-switch-25.4R1.12 | vJunos-switch-25.4R1.12.qcow2 | 5120 MB | 4 | 11 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VEX -cpu host |
-| Juniper-SSR-7.2.3 | empty100G.qcow2 (CD: the SSR ISO) | 16384 MB | 6 | 6 | virtio-net-pci | |
+| Juniper-SSR-7.2.3 | empty100G.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
 
-On both vJunos templates set the disk interface to virtio and the action on close to power off.
+On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. Attach the SSR ISO as the SSR template's CD, with the boot order set to CD then disk, only if you are installing an SSR node from scratch; the week 2 project's nodes are already installed and boot from disk.
 
 Server size. Every node in a week runs at once. Plan for at least this much free memory on the GNS3 server, plus headroom for the host itself:
 
