@@ -7,7 +7,7 @@ Weeks
 | Week | Topic | Folder | Project file |
 |---|---|---|---|
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
-| 2 | Juniper Session Smart Router (SSR) | Not yet released | |
+| 2 | Juniper Session Smart Router (SSR): conductor, tenants, services, service routes, reading sessions, a missing policy | [week-02-juniper-ssr](week-02-juniper-ssr) | Project file coming soon |
 | 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
 | 4 | MPLS, part 1 of 2 | Not yet released | |
 | 5 | MPLS, part 2 of 2 | Not yet released | |
@@ -39,14 +39,14 @@ Templates. Create these before importing, named exactly as shown, so the nodes m
 | vJunos-switch-25.4R1.12 | vJunos-switch-25.4R1.12.qcow2 | 5120 MB | 4 | 11 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VEX -cpu host |
 | Juniper-SSR-7.2.3 | empty100G.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
 
-On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. Attach the SSR ISO as the SSR template's CD, with the boot order set to CD then disk, only if you are installing an SSR node from scratch; the week 2 project's nodes are already installed and boot from disk.
+On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. Attach the SSR ISO as the SSR template's CD, with the boot order set to CD then disk, only if you are installing an SSR node from scratch; the week 2 project's nodes are already installed and boot from disk. The week 2 configuration names each SSR network interface by its Peripheral Component Interconnect (PCI) address, and GNS3 3.0 places the adapters behind a PCI bridge (adapter N at 0000:02:0N.0) where 2.2 did not, which is one more reason week 2 needs GNS3 3.0.
 
-Server size. Every node in a week runs at once. Plan for at least this much free memory and these processor threads on the GNS3 server, plus headroom for the host itself. Each vJunos router held about two host threads even when idle on the validated builds, so the core weeks need a server of about 24 threads; on a smaller one, boots and commits are slower but still finish:
+Server size. Every node in a week runs at once. Plan for at least this much free memory and these processor threads on the GNS3 server, plus headroom for the host itself. On the validated builds each vJunos router held about two host threads even when idle, and each SSR router about three and a half, because its forwarding plane polls its interfaces. The core weeks therefore need a server of about 24 threads; on a smaller one, boots and commits are slower but still finish:
 
 | Week | Nodes | Memory for the Juniper nodes | Host threads, roughly |
 |---|---|---|---|
 | 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB | 10 |
-| 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB | not yet measured |
+| 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB | 8 |
 | 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB | 20 |
 | 7 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
 
