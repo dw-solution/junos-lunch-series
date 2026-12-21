@@ -18,7 +18,7 @@ Each week's folder and release are added once its lab has been built and every c
 
 What You Need
 
-GNS3 3.0 (built and tested on 3.0.6) on a Linux server, or the GNS3 VM, that can run QEMU virtual machines under Kernel-based Virtual Machine (KVM) acceleration. The projects are exported from GNS3 3.0 and will not import into GNS3 2.2; on 2.2, build the lab by hand from the diagram and load each day's configuration files instead. The Juniper nodes start with -cpu host, so a GNS3 VM needs nested virtualization turned on in its hypervisor.
+GNS3 2.2 (built on 2.2.59, for servers and clients on 2.2.63) on a Linux server, or the GNS3 VM, that can run QEMU virtual machines under Kernel-based Virtual Machine (KVM) acceleration. The projects are GNS3 2.2 exports; GNS3 3.0 can also import them. The Juniper nodes start with -cpu host, so a GNS3 VM needs nested virtualization turned on in its hypervisor.
 
 Images. Download these from Juniper with a Juniper account; they are licensed by Juniper and are not included here. Place each one on the GNS3 server under exactly the filename shown, because an imported project finds its disks by filename and will not start a node whose image is missing or renamed.
 
