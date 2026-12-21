@@ -7,7 +7,7 @@ Weeks
 | Week | Topic | Folder | Project file |
 |---|---|---|---|
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
-| 2 | Juniper Session Smart Router (SSR): conductor, tenants, services, service routes, reading sessions, a missing policy | [week-02-juniper-ssr](week-02-juniper-ssr) | Project file coming soon |
+| 2 | Juniper Session Smart Router (SSR): conductor, tenants, services, service routes, reading sessions, a missing policy | [week-02-juniper-ssr](week-02-juniper-ssr) | [Release week-02](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-02) |
 | 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
 | 4 | MPLS, part 1 of 2 | Not yet released | |
 | 5 | MPLS, part 2 of 2 | Not yet released | |
@@ -26,8 +26,9 @@ Images. Download these from Juniper with a Juniper account; they are licensed by
 |---|---|---|
 | vJunos-router-25.4R1.12.qcow2 | 1, 3 to 7 | Every router in the Junos weeks |
 | vJunos-switch-25.4R1.12.qcow2 | 1 | The switch on the week 1 switching day |
-| empty100G.qcow2 | 2 | Blank 100 GB base disk the installed SSR nodes are built on; create it with qemu-img create -f qcow2 empty100G.qcow2 100G |
-| SSR-7.2.3-8.r2.el9.x86_64.ibu-v1.iso | 2, optional | The SSR 7.2.3 installer. The week 2 project ships with SSR already installed, so you need the ISO only to build an SSR node from scratch |
+| SSR-7.2.3-W02-Conductor.qcow2, SSR-7.2.3-W02-SSR1.qcow2, SSR-7.2.3-W02-SSR2.qcow2 | 2 | Not a download: SSR 7.2.3 installed and initialized at the week 2 start state, built once per GNS3 server (see Week 2 images below) |
+| SSR-7.2.3-8.r2.el9.x86_64.ibu-v1.iso | 2 | The SSR 7.2.3 installer, needed once to build the three week 2 images |
+| empty100G.qcow2 | 2 | Blank 100 GB disk the SSR installer writes to; create it with qemu-img create -f qcow2 empty100G.qcow2 100G |
 
 The hosts in every lab are GNS3's built-in Virtual PC Simulator (VPCS), and week 2 also uses the built-in Ethernet switch; neither needs an image.
 
@@ -38,8 +39,13 @@ Templates. Create these before importing, named exactly as shown, so the nodes m
 | vJunos-router 25.4R1.12 | vJunos-router-25.4R1.12.qcow2 | 5120 MB | 4 | 17 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VMX,family=lab -cpu host |
 | vJunos-switch-25.4R1.12 | vJunos-switch-25.4R1.12.qcow2 | 5120 MB | 4 | 11 | virtio-net-pci | -serial mon:stdio -nographic -smbios type=1,product=VM-VEX -cpu host |
 | Juniper-SSR-7.2.3 | empty100G.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
+| Juniper-SSR-7.2.3-W02-Conductor | SSR-7.2.3-W02-Conductor.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
+| Juniper-SSR-7.2.3-W02-SSR1 | SSR-7.2.3-W02-SSR1.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
+| Juniper-SSR-7.2.3-W02-SSR2 | SSR-7.2.3-W02-SSR2.qcow2 | 16384 MB | 6 | 6 | virtio-net-pci | -cpu host |
 
-On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. Attach the SSR ISO as the SSR template's CD, with the boot order set to CD then disk, only if you are installing an SSR node from scratch; the week 2 project's nodes are already installed and boot from disk. The week 2 configuration names each SSR network interface by its Peripheral Component Interconnect (PCI) address, and GNS3 3.0 places the adapters behind a PCI bridge (adapter N at 0000:02:0N.0) where 2.2 did not, which is one more reason week 2 needs GNS3 3.0.
+On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. The Juniper-SSR-7.2.3 template is only for building the week 2 images: attach the SSR ISO as its CD and set the boot order to CD then disk. The three W02 templates have no CD, boot from disk only, and use linked clones, so every engineer who imports week 2 gets a private copy of each router layered over the shared image. The week 2 configuration names each SSR network interface by its Peripheral Component Interconnect (PCI) address, and GNS3 3.0 places the adapters behind a PCI bridge (adapter N at 0000:02:0N.0) where 2.2 did not, which is one more reason week 2 needs GNS3 3.0.
+
+Week 2 images. Juniper's SSR software cannot be published here, and installing and initializing three SSR nodes takes time no lunch session has, so week 2 runs on three images built once per GNS3 server and shared by everyone who uses it. Build them from the SSR ISO by following [week-02-juniper-ssr/install-notes.md](week-02-juniper-ssr/install-notes.md): install SSR on three nodes from the Juniper-SSR-7.2.3 template, initialize them as the conductor, SSR1, and SSR2, load the start configuration, shut each one down cleanly, and flatten each disk into its image. If your team already has a server with the images, copy the three files from it instead; they are the same for every engineer.
 
 Server size. Every node in a week runs at once. Plan for at least this much free memory and these processor threads on the GNS3 server, plus headroom for the host itself. On the validated builds each vJunos router held about two host threads even when idle, and each SSR router about three and a half, because its forwarding plane polls its interfaces. The core weeks therefore need a server of about 24 threads; on a smaller one, boots and commits are slower but still finish:
 
