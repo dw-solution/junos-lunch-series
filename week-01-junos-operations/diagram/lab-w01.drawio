@@ -1,16 +1,16 @@
 <mxfile host="build_diagram.py"><diagram name="lab"><mxGraphModel><root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-        <mxCell id="R1" value="R1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="R1" value="R1&lt;br&gt;lo0 198.51.100.1/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="810" y="350" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="R2" value="R2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="R2" value="R2&lt;br&gt;lo0 198.51.100.2/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="1210" y="350" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="R3" value="R3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="R3" value="R3&lt;br&gt;lo0 198.51.100.3/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="1210" y="700" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="R4" value="R4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="R4" value="R4&lt;br&gt;lo0 198.51.100.4/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="810" y="700" width="110" height="50" as="geometry"/>
         </mxCell>
         <mxCell id="SW1" value="SW1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
@@ -60,7 +60,7 @@
         <mxCell id="gov" value="Junos Operations Lab, Week 1&lt;br&gt;Identifier: LUNCH-DGM-001&lt;br&gt;Version 1.0, 2026-10-26&lt;br&gt;Owner: Doug Webb&lt;br&gt;Unclassified; isolated lab, documentation address ranges only&lt;br&gt;Register: diagrams/lab-w01-register.xlsx" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
           <mxGeometry x="40" y="20" width="330" height="118" as="geometry"/>
         </mxCell>
-        <mxCell id="legend" value="Legend&lt;br&gt;Rounded blue box: vJunos router&lt;br&gt;Rounded red box: Juniper SSR&lt;br&gt;Rounded green box: vJunos switch&lt;br&gt;Green box: Ethernet switch&lt;br&gt;Dashed gray box: VPCS host&lt;br&gt;Edge label: node, interface, address at each end&lt;br&gt;Layer 4: not applicable (no services or filters)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
-          <mxGeometry x="400" y="20" width="330" height="154" as="geometry"/>
+        <mxCell id="legend" value="Legend&lt;br&gt;Rounded blue box: vJunos router&lt;br&gt;Rounded green box: vJunos switch&lt;br&gt;Dashed gray box: VPCS host&lt;br&gt;Edge label: node, interface, address at each end&lt;br&gt;Layer 4: not applicable (no services or filters)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="330" height="118" as="geometry"/>
         </mxCell>
       </root></mxGraphModel></diagram></mxfile>

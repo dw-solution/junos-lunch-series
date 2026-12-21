@@ -8,7 +8,7 @@ Weeks
 |---|---|---|---|
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
 | 2 | Juniper Session Smart Router (SSR) | Not yet released | |
-| 3 | IS-IS | Not yet released | |
+| 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
 | 4 | MPLS, part 1 of 2 | Not yet released | |
 | 5 | MPLS, part 2 of 2 | Not yet released | |
 | 6 | MP-BGP, part 1 of 2 | Not yet released | |
@@ -41,14 +41,14 @@ Templates. Create these before importing, named exactly as shown, so the nodes m
 
 On every template set the disk interface to virtio, the console to telnet, and the action on close to power off. Attach the SSR ISO as the SSR template's CD, with the boot order set to CD then disk, only if you are installing an SSR node from scratch; the week 2 project's nodes are already installed and boot from disk.
 
-Server size. Every node in a week runs at once. Plan for at least this much free memory on the GNS3 server, plus headroom for the host itself:
+Server size. Every node in a week runs at once. Plan for at least this much free memory and these processor threads on the GNS3 server, plus headroom for the host itself. Each vJunos router held about two host threads even when idle on the validated builds, so the core weeks need a server of about 24 threads; on a smaller one, boots and commits are slower but still finish:
 
-| Week | Nodes | Memory for the Juniper nodes |
-|---|---|---|
-| 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB |
-| 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB |
-| 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB |
-| 7 | 11 vJunos-router, 5 VPCS | 55 GB |
+| Week | Nodes | Memory for the Juniper nodes | Host threads, roughly |
+|---|---|---|---|
+| 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB | 10 |
+| 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB | not yet measured |
+| 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB | 20 |
+| 7 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
 
 Getting a Lab Running
 
@@ -80,6 +80,6 @@ In Each Week's Folder
 - runbook.pdf and runbook.docx: every step, with expected output.
 - handout.pdf and handout.docx: a one-page command reference.
 - diagram/: the lab diagram as PNG, PDF, and draw.io, with its register spreadsheet, which records every interface, address, and hardware address in the lab. When the diagram and your memory disagree, the register wins.
-- configs/dayN/start and configs/dayN/solution: each node's configuration at the start and end of every day, as set commands. To jump to any day, paste that day's start file into each node with load set terminal, as the runbook shows.
+- configs: each node's configuration as set commands. Week 1 has configs/dayN/start and configs/dayN/solution for every day; the one-session weeks have configs/start and configs/solution. To jump to a starting point, paste the start file into each node with load set terminal, as the runbook shows.
 
 Prepared by Doug Webb. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); see LICENSE. You may share and adapt this material with credit.
