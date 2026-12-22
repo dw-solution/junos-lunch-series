@@ -9,7 +9,7 @@ Weeks
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
 | 2 | Juniper Session Smart Router (SSR): conductor, tenants, services, service routes, reading sessions, a missing policy | [week-02-juniper-ssr](week-02-juniper-ssr) | [Release week-02](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-02) |
 | 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
-| 4 | MPLS, part 1 of 2 | Not yet released | |
+| 4 | MPLS, part 1 of 2: family mpls, LDP labels and inet.3, an RSVP-TE LSP on a strict path, a path that cannot exist | [week-04-mpls-part-1](week-04-mpls-part-1) | [Release week-04](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-04) |
 | 5 | MPLS, part 2 of 2 | Not yet released | |
 | 6 | MP-BGP, part 1 of 2 | Not yet released | |
 | 7 | MP-BGP, part 2 of 2 | Not yet released | |
