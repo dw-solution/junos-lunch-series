@@ -10,7 +10,7 @@ Weeks
 | 2 | Juniper Session Smart Router (SSR): conductor, tenants, services, service routes, reading sessions, a missing policy | [week-02-juniper-ssr](week-02-juniper-ssr) | [Release week-02](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-02) |
 | 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
 | 4 | MPLS, part 1 of 2: family mpls, LDP labels and inet.3, an RSVP-TE LSP on a strict path, a path that cannot exist | [week-04-mpls-part-1](week-04-mpls-part-1) | [Release week-04](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-04) |
-| 5 | MPLS, part 2 of 2 | Not yet released | |
+| 5 | MPLS, part 2 of 2: Segment Routing on IS-IS, labels from the SRGB, removing LDP and RSVP, TI-LFA backups, a link that fails under load | [week-05-mpls-part-2](week-05-mpls-part-2) | [Release week-05](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-05) |
 | 6 | MP-BGP, part 1 of 2 | Not yet released | |
 | 7 | MP-BGP, part 2 of 2 | Not yet released | |
 
