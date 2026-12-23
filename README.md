@@ -12,9 +12,9 @@ Weeks
 | 4 | MPLS, part 1 of 2: family mpls, LDP labels and inet.3, an RSVP-TE LSP on a strict path, a path that cannot exist | [week-04-mpls-part-1](week-04-mpls-part-1) | [Release week-04](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-04) |
 | 5 | MPLS, part 2 of 2: Segment Routing on IS-IS, labels from the SRGB, removing LDP and RSVP, TI-LFA backups, a link that fails under load | [week-05-mpls-part-2](week-05-mpls-part-2) | [Release week-05](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-05) |
 | 6 | MP-BGP, part 1 of 2: a route reflector, a VRF per customer, RD and RT, the two-label stack over Segment Routing, a route target that does not match | [week-06-mp-bgp-part-1](week-06-mp-bgp-part-1) | [Release week-06](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-06) |
-| 7 | MP-BGP, part 2 of 2 | Not yet released | |
+| 7 | MP-BGP, part 2 of 2: route targets as policy, two customers on one prefix, hub and spoke, an extranet, a route target that leaks and strands at once | [week-07-mp-bgp-part-2](week-07-mp-bgp-part-2) | [Release week-07](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-07) |
 
-Each week's folder and release are added once its lab has been built and every check in it has passed. Two further sessions in the series are taught on site with real equipment and have no lab here.
+Every week's lab was built and every check in it passed before its folder and release were published. Two further sessions in the series are taught on site with real equipment and have no lab here.
 
 What You Need
 
