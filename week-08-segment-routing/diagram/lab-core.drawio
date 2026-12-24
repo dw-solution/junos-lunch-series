@@ -1,0 +1,134 @@
+<mxfile host="build_diagram.py"><diagram name="lab"><mxGraphModel><root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="P1" value="P1&lt;br&gt;lo0 198.18.0.1/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="160" y="650" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="P2" value="P2&lt;br&gt;lo0 198.18.0.2/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="650" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="P3" value="P3&lt;br&gt;lo0 198.18.0.3/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="850" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="P4" value="P4&lt;br&gt;lo0 198.18.0.4/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="160" y="850" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="PE1" value="PE1&lt;br&gt;lo0 198.18.0.11/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="310" y="500" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="PE2" value="PE2&lt;br&gt;lo0 198.18.0.12/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1000" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="CE-A1" value="CE-A1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="160" y="350" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="CE-B1" value="CE-B1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="350" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="CE-A2" value="CE-A2&lt;br&gt;lo0 192.0.2.193/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1150" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="CE-A3" value="CE-A3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1150" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="CE-B2" value="CE-B2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1150" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="H-A1" value="H-A1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#666666;dashed=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="160" y="200" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="H-B1" value="H-B1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#666666;dashed=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="200" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="H-A2" value="H-A2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#666666;dashed=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1300" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="H-A3" value="H-A3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#666666;dashed=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1300" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="H-B2" value="H-B2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f7f7f7;strokeColor=#666666;dashed=1;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1300" width="110" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0" value="P1 ge-0/0/0 198.18.1.0/31&lt;br&gt;P2 ge-0/0/0 198.18.1.1/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P1" target="P2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" value="P2 ge-0/0/1 198.18.1.2/31&lt;br&gt;P3 ge-0/0/0 198.18.1.3/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P2" target="P3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="P3 ge-0/0/1 198.18.1.4/31&lt;br&gt;P4 ge-0/0/0 198.18.1.5/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P3" target="P4">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="P4 ge-0/0/1 198.18.1.6/31&lt;br&gt;P1 ge-0/0/1 198.18.1.7/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P4" target="P1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="P1 ge-0/0/2 198.18.1.8/31&lt;br&gt;P3 ge-0/0/2 198.18.1.9/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P1" target="P3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="P1 ge-0/0/3 198.18.1.10/31&lt;br&gt;PE1 ge-0/0/0 198.18.1.11/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P1" target="PE1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="P2 ge-0/0/2 198.18.1.12/31&lt;br&gt;PE1 ge-0/0/1 198.18.1.13/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P2" target="PE1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="P3 ge-0/0/3 198.18.1.14/31&lt;br&gt;PE2 ge-0/0/0 198.18.1.15/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P3" target="PE2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="P4 ge-0/0/2 198.18.1.16/31&lt;br&gt;PE2 ge-0/0/1 198.18.1.17/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="P4" target="PE2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="PE1 ge-0/0/2 198.19.0.0/31&lt;br&gt;CE-A1 ge-0/0/0 198.19.0.1/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PE1" target="CE-A1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="PE2 ge-0/0/2 198.19.0.2/31&lt;br&gt;CE-A2 ge-0/0/0 198.19.0.3/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PE2" target="CE-A2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="PE1 ge-0/0/3 198.19.0.4/31&lt;br&gt;CE-B1 ge-0/0/0 198.19.0.5/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PE1" target="CE-B1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="PE2 ge-0/0/3 198.19.0.6/31&lt;br&gt;CE-B2 ge-0/0/0 198.19.0.7/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PE2" target="CE-B2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="PE2 ge-0/0/4 198.19.0.8/31&lt;br&gt;CE-A3 ge-0/0/0 198.19.0.9/31" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PE2" target="CE-A3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="CE-A1 ge-0/0/1 192.0.2.1/26&lt;br&gt;H-A1 e0 192.0.2.10/26" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="CE-A1" target="H-A1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="CE-A2 ge-0/0/1 192.0.2.65/26&lt;br&gt;H-A2 e0 192.0.2.74/26" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="CE-A2" target="H-A2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="CE-A3 ge-0/0/1 192.0.2.129/26&lt;br&gt;H-A3 e0 192.0.2.138/26" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="CE-A3" target="H-A3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="CE-B1 ge-0/0/1 198.51.100.1/26&lt;br&gt;H-B1 e0 198.51.100.10/26" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="CE-B1" target="H-B1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="CE-B2 ge-0/0/1 192.0.2.1/26&lt;br&gt;H-B2 e0 192.0.2.10/26" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#000000;fontSize=9;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="CE-B2" target="H-B2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gov" value="Working Lunch Core Lab, Weeks 3 to 8&lt;br&gt;Identifier: LUNCH-DGM-003&lt;br&gt;Version 1.1, 2026-12-23&lt;br&gt;Owner: Doug Webb&lt;br&gt;Unclassified; isolated lab, documentation address ranges only&lt;br&gt;Register: diagrams/lab-core-register.xlsx" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="330" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" value="Legend&lt;br&gt;Rounded blue box: vJunos router&lt;br&gt;Dashed gray box: VPCS host&lt;br&gt;Edge label: node, interface, address at each end&lt;br&gt;Layer 4: not applicable (no services or filters)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="330" height="100" as="geometry"/>
+        </mxCell>
+      </root></mxGraphModel></diagram></mxfile>

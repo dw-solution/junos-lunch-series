@@ -1,22 +1,22 @@
 <mxfile host="build_diagram.py"><diagram name="lab"><mxGraphModel><root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-        <mxCell id="P1" value="P1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="P1" value="P1&lt;br&gt;lo0 198.18.0.1/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="160" y="650" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="P2" value="P2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="P2" value="P2&lt;br&gt;lo0 198.18.0.2/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="460" y="650" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="P3" value="P3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="P3" value="P3&lt;br&gt;lo0 198.18.0.3/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="460" y="850" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="P4" value="P4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="P4" value="P4&lt;br&gt;lo0 198.18.0.4/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="160" y="850" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="PE1" value="PE1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="PE1" value="PE1&lt;br&gt;lo0 198.18.0.11/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="310" y="500" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="PE2" value="PE2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="PE2" value="PE2&lt;br&gt;lo0 198.18.0.12/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="310" y="1000" width="110" height="50" as="geometry"/>
         </mxCell>
         <mxCell id="CE-A1" value="CE-A1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
@@ -25,7 +25,7 @@
         <mxCell id="CE-B1" value="CE-B1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="460" y="350" width="110" height="50" as="geometry"/>
         </mxCell>
-        <mxCell id="CE-A2" value="CE-A2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="CE-A2" value="CE-A2&lt;br&gt;lo0 192.0.2.193/32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="60" y="1150" width="110" height="50" as="geometry"/>
         </mxCell>
         <mxCell id="CE-A3" value="CE-A3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=0;align=center;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
@@ -125,7 +125,7 @@
           <mxGeometry relative="1" as="geometry">
           </mxGeometry>
         </mxCell>
-        <mxCell id="gov" value="Working Lunch Core Lab, Weeks 3 to 7&lt;br&gt;Identifier: LUNCH-DGM-003&lt;br&gt;Version 1.0, 2026-10-26&lt;br&gt;Owner: Doug Webb&lt;br&gt;Unclassified; isolated lab, documentation address ranges only&lt;br&gt;Register: diagrams/lab-core-register.xlsx" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
+        <mxCell id="gov" value="Working Lunch Core Lab, Weeks 3 to 8&lt;br&gt;Identifier: LUNCH-DGM-003&lt;br&gt;Version 1.1, 2026-12-23&lt;br&gt;Owner: Doug Webb&lt;br&gt;Unclassified; isolated lab, documentation address ranges only&lt;br&gt;Register: diagrams/lab-core-register.xlsx" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">
           <mxGeometry x="40" y="20" width="330" height="118" as="geometry"/>
         </mxCell>
         <mxCell id="legend" value="Legend&lt;br&gt;Rounded blue box: vJunos router&lt;br&gt;Dashed gray box: VPCS host&lt;br&gt;Edge label: node, interface, address at each end&lt;br&gt;Layer 4: not applicable (no services or filters)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1">

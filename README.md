@@ -13,6 +13,7 @@ Weeks
 | 5 | MPLS, part 2 of 2: Segment Routing on IS-IS, labels from the SRGB, removing LDP and RSVP, TI-LFA backups, a link that fails under load | [week-05-mpls-part-2](week-05-mpls-part-2) | [Release week-05](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-05) |
 | 6 | MP-BGP, part 1 of 2: a route reflector, a VRF per customer, RD and RT, the two-label stack over Segment Routing, a route target that does not match | [week-06-mp-bgp-part-1](week-06-mp-bgp-part-1) | [Release week-06](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-06) |
 | 7 | MP-BGP, part 2 of 2: route targets as policy, two customers on one prefix, hub and spoke, an extranet, a route target that leaks and strands at once | [week-07-mp-bgp-part-2](week-07-mp-bgp-part-2) | [Release week-07](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-07) |
+| 8 | Segment Routing in depth: node and adjacency SIDs, segment lists, Flexible Algorithm, steering a customer by color onto the lowest delay path, TI-LFA repair labels | [week-08-segment-routing](week-08-segment-routing) | [Release week-08](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-08) |
 
 Every week's lab was built and every check in it passed before its folder and release were published. Two further sessions in the series are taught on site with real equipment and have no lab here.
 
@@ -24,7 +25,7 @@ Images. Download these from Juniper with a Juniper account; they are licensed by
 
 | Image file | Weeks | Notes |
 |---|---|---|
-| vJunos-router-25.4R1.12.qcow2 | 1, 3 to 7 | Every router in the Junos weeks |
+| vJunos-router-25.4R1.12.qcow2 | 1, 3 to 8 | Every router in the Junos weeks |
 | vJunos-switch-25.4R1.12.qcow2 | 1 | The switch on the week 1 switching day |
 | SSR-7.2.3-W02-Conductor.qcow2, SSR-7.2.3-W02-SSR1.qcow2, SSR-7.2.3-W02-SSR2.qcow2 | 2 | Not a download: SSR 7.2.3 installed and initialized at the week 2 start state, built once per GNS3 server (see Week 2 images below) |
 | SSR-7.2.3-8.r2.el9.x86_64.ibu-v1.iso | 2 | The SSR 7.2.3 installer, needed once to build the three week 2 images |
@@ -54,7 +55,7 @@ Server size. Every node in a week runs at once. Plan for at least this much free
 | 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB | 10 |
 | 2 | 3 SSR, 2 VPCS, 1 Ethernet switch | 48 GB | 8 |
 | 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB | 20 |
-| 7 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
+| 7 and 8 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
 
 Getting a Lab Running
 
