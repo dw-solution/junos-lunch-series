@@ -7,15 +7,15 @@ Weeks
 | Week | Topic | Folder | Project file |
 |---|---|---|---|
 | 1 | Junos Operations: CLI, changing safely, interfaces, switching with IRB, static routing | [week-01-junos-operations](week-01-junos-operations) | [Release week-01](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-01) |
-| 3 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-03-is-is](week-03-is-is) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
-| 4 | MPLS, part 1 of 2: family mpls, LDP labels and inet.3, an RSVP-TE LSP on a strict path, a path that cannot exist | [week-04-mpls-part-1](week-04-mpls-part-1) | [Release week-04](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-04) |
-| 5 | MPLS, part 2 of 2: Segment Routing on IS-IS, labels from the SRGB, removing LDP and RSVP, TI-LFA backups, a link that fails under load | [week-05-mpls-part-2](week-05-mpls-part-2) | [Release week-05](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-05) |
-| 6 | MP-BGP, part 1 of 2: a route reflector, a VRF per customer, RD and RT, the two-label stack over Segment Routing, a route target that does not match | [week-06-mp-bgp-part-1](week-06-mp-bgp-part-1) | [Release week-06](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-06) |
-| 7 | MP-BGP, part 2 of 2: route targets as policy, two customers on one prefix, hub and spoke, an extranet, a route target that leaks and strands at once | [week-07-mp-bgp-part-2](week-07-mp-bgp-part-2) | [Release week-07](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-07) |
-| 8 | Segment Routing in depth: node and adjacency SIDs, segment lists, Flexible Algorithm, steering a customer by color onto the lowest delay path, TI-LFA repair labels | [week-08-segment-routing](week-08-segment-routing) | [Release week-08](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-08) |
-| 9 | QoS over Segment Routing: classes at the edge, EXP marks across the core, real applications from host to host, an untrusted mark, and a capstone with no hints | [week-09-qos-over-sr-mpls](week-09-qos-over-sr-mpls) | [Release week-09](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-09) |
+| 2 | IS-IS: adjacencies, the link-state database, an MTU mismatch, steering with metrics | [week-02-is-is](week-02-is-is) | [Release week-02](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-02) |
+| 3 | MPLS, part 1 of 2: family mpls, LDP labels and inet.3, an RSVP-TE LSP on a strict path, a path that cannot exist | [week-03-mpls-part-1](week-03-mpls-part-1) | [Release week-03](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-03) |
+| 4 | MPLS, part 2 of 2: Segment Routing on IS-IS, labels from the SRGB, removing LDP and RSVP, TI-LFA backups, a link that fails under load | [week-04-mpls-part-2](week-04-mpls-part-2) | [Release week-04](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-04) |
+| 5 | MP-BGP, part 1 of 2: a route reflector, a VRF per customer, RD and RT, the two-label stack over Segment Routing, a route target that does not match | [week-05-mp-bgp-part-1](week-05-mp-bgp-part-1) | [Release week-05](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-05) |
+| 6 | MP-BGP, part 2 of 2: route targets as policy, two customers on one prefix, hub and spoke, an extranet, a route target that leaks and strands at once | [week-06-mp-bgp-part-2](week-06-mp-bgp-part-2) | [Release week-06](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-06) |
+| 7 | Segment Routing in depth: node and adjacency SIDs, segment lists, Flexible Algorithm, steering a customer by color onto the lowest delay path, TI-LFA repair labels | [week-07-segment-routing](week-07-segment-routing) | [Release week-07](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-07) |
+| 8 | QoS over Segment Routing: classes at the edge, EXP marks across the core, real applications from host to host, an untrusted mark, and a capstone with no hints | [week-08-qos-over-sr-mpls](week-08-qos-over-sr-mpls) | [Release week-08](https://github.com/dw-solution/junos-lunch-series/releases/tag/week-08) |
 
-There is no week 2 here. It covered the Juniper Session Smart Router, a different product that no other week builds on, and it now has its own repository: [juniper-ssr-lab](https://github.com/dw-solution/juniper-ssr-lab). The other weeks keep their numbers; go straight from week 1 to week 3.
+The Juniper Session Smart Router lab was once week 2 of this series. It is a different product that no other week builds on, so it now has its own repository, [juniper-ssr-lab](https://github.com/dw-solution/juniper-ssr-lab), and on 2026-12-24 the later weeks moved down by one to close the gap. If you downloaded a project or runbook before that date, IS-IS was week 3 and QoS over Segment Routing was week 9; take one off any number from 3 to 9 to find it here.
 
 Every week's lab was built and every check in it passed before its folder and release were published. Two further sessions in the series are taught on site with real equipment and have no lab here. If you want Segment Routing as one standalone lab instead, on its own topology, see [junos-sr-mpls-training](https://github.com/dw-solution/junos-sr-mpls-training).
 
@@ -27,9 +27,9 @@ Images. Download the vJunos images from Juniper with a Juniper account; they are
 
 | Image file | Weeks | Notes |
 |---|---|---|
-| vJunos-router-25.4R1.12.qcow2 | 1, 3 to 9 | Every router in the Junos weeks |
+| vJunos-router-25.4R1.12.qcow2 | 1 to 8 | Every router in the Junos weeks |
 | vJunos-switch-25.4R1.12.qcow2 | 1 | The switch on the week 1 switching day |
-| [Rocky-9-GenericCloud-Base-9.3-20231113.0.x86_64.qcow2](https://dl.rockylinux.org/vault/rocky/9.3/images/x86_64/Rocky-9-GenericCloud-Base-9.3-20231113.0.x86_64.qcow2) | 9 | The two Linux hosts on customer B's sites; SHA-256 7713278c37f29b0341b0a841ca3ec5c3724df86b4d97e7ee4a2a85def9b2e651 |
+| [Rocky-9-GenericCloud-Base-9.3-20231113.0.x86_64.qcow2](https://dl.rockylinux.org/vault/rocky/9.3/images/x86_64/Rocky-9-GenericCloud-Base-9.3-20231113.0.x86_64.qcow2) | 8 | The two Linux hosts on customer B's sites; SHA-256 7713278c37f29b0341b0a841ca3ec5c3724df86b4d97e7ee4a2a85def9b2e651 |
 
 The other hosts are GNS3's built-in Virtual PC Simulator (VPCS), which needs no image.
 
@@ -48,9 +48,9 @@ Server size. Every node in a week runs at once. Plan for at least this much free
 | Week | Nodes | Memory for the Juniper nodes | Host threads, roughly |
 |---|---|---|---|
 | 1 | 4 vJunos-router, 1 vJunos-switch, 3 VPCS | 25 GB | 10 |
-| 3 to 6 | 10 vJunos-router, 4 VPCS | 50 GB | 20 |
-| 7 and 8 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
-| 9 | 11 vJunos-router, 2 Rocky Linux, 3 VPCS | 55 GB, plus 4 GB for the Linux hosts | 22 |
+| 2 to 5 | 10 vJunos-router, 4 VPCS | 50 GB | 20 |
+| 6 and 7 | 11 vJunos-router, 5 VPCS | 55 GB | 22 |
+| 8 | 11 vJunos-router, 2 Rocky Linux, 3 VPCS | 55 GB, plus 4 GB for the Linux hosts | 22 |
 
 Getting a Lab Running
 
@@ -67,7 +67,7 @@ These logins exist only in these labs, which never connect to anything outside t
 |---|---|---|---|
 | vJunos-router and vJunos-switch | Console | lab | Juniper123 |
 | vJunos-router and vJunos-switch | Console, root | root | Juniper123 |
-| Rocky Linux hosts (week 9) | Console | lab | Juniper123 |
+| Rocky Linux hosts (week 8) | Console | lab | Juniper123 |
 | VPCS hosts | Console | none | none |
 
 Addressing
@@ -79,7 +79,7 @@ In Each Week's Folder
 - runbook.pdf and runbook.docx: every step, with expected output.
 - handout.pdf and handout.docx: a short command reference.
 - diagram/: the lab diagram as PNG, PDF, and draw.io, with its register spreadsheet, which records every interface, address, and hardware address in the lab. When the diagram and your memory disagree, the register wins.
-- configs: each node's configuration as set commands. Weeks 1, 8, and 9 have configs/dayN/start and configs/dayN/solution for every day, except that week 9's capstone, day 5, has only a start; the one-session weeks have configs/start and configs/solution. To jump to a starting point, paste the start file into each node with load set terminal, as the runbook shows.
-- apps (week 9): the small Python programs that send and receive traffic between the Linux hosts. They are already on the hosts in the project; the copies here are for reading.
+- configs: each node's configuration as set commands. Weeks 1, 7, and 8 have configs/dayN/start and configs/dayN/solution for every day, except that week 8's capstone, day 5, has only a start; the one-session weeks have configs/start and configs/solution. To jump to a starting point, paste the start file into each node with load set terminal, as the runbook shows.
+- apps (week 8): the small Python programs that send and receive traffic between the Linux hosts. They are already on the hosts in the project; the copies here are for reading.
 
 Prepared by Doug Webb. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0); see LICENSE. You may share and adapt this material with credit.
