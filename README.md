@@ -77,7 +77,7 @@ Every address comes from the documentation ranges (192.0.2.0/24, 198.51.100.0/24
 In Each Week's Folder
 
 - runbook.pdf and runbook.docx: every step, with expected output.
-- handout.pdf and handout.docx: a one-page command reference.
+- handout.pdf and handout.docx: a short command reference.
 - diagram/: the lab diagram as PNG, PDF, and draw.io, with its register spreadsheet, which records every interface, address, and hardware address in the lab. When the diagram and your memory disagree, the register wins.
 - configs: each node's configuration as set commands. Weeks 1, 8, and 9 have configs/dayN/start and configs/dayN/solution for every day, except that week 9's capstone, day 5, has only a start; the one-session weeks have configs/start and configs/solution. To jump to a starting point, paste the start file into each node with load set terminal, as the runbook shows.
 - apps (week 9): the small Python programs that send and receive traffic between the Linux hosts. They are already on the hosts in the project; the copies here are for reading.
